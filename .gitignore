@@ -1,0 +1,10 @@
+# 备份与临时文件
+_backup_旧版_20261215/
+_shot_*.html
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
