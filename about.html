@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="关于本站：制作团队、设计思路、技术要点与联系方式，以及游客留言表单。">
+<title>关于本站 · 制作说明与留言 | 仪陇红色文化</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/intel.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="container">
+    <a class="logo" href="index.html">
+      <span class="seal">德乡</span>
+      <span>仪陇红色文化<small>YILONG · RED CULTURE</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="zhude.html">朱德故里</a>
+      <a href="zhangside.html">张思德故里</a>
+      <a href="linlang.html">琳琅山水</a>
+      <a href="feiyi.html">南充非遗</a>
+      <a href="about.html" class="active">关于与留言</a>
+        <a href="zhude140.html" class="nav-anniv">140 周年</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="music-btn paused" id="musicBtn" type="button" aria-pressed="false" aria-label="播放或暂停背景音乐">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="txt">点此听国风配乐</span>
+      </button>
+      <button class="burger" type="button" aria-label="展开菜单" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="bg" style="background-image:url('images/ding-courtyard.jpg')"></div>
+  <div class="inner">
+    <p class="crumb"><a href="index.html">首页</a> / <span>关于与留言</span></p>
+    <h1>关于本站</h1>
+    <p class="lead">一个学生做的仪陇红色文化网页：从资料收集、结构规划到代码实现，全部手写完成。这里说明制作思路、技术要点与联系方式。</p>
+  </div>
+  <span class="seal stamp">网页<br>作品</span>
+</section>
+
+<nav class="subnav" aria-label="页内导航">
+  <div class="container">
+    <a href="#about">制作说明</a>
+    <a href="#tech">技术要点</a>
+    <a href="#team">制作团队</a>
+    <a href="#form">留言板</a>
+    <a href="#refs">参考资料</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 制作说明 -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-label">制作说明</p>
+        <h2 class="sec-title">为什么做南充，为什么是朱德故里</h2>
+      </div>
+
+      <div class="split">
+        <div class="txt reveal">
+          <p>提到四川旅游，多数人先想到成都、九寨、峨眉。但南充有点不一样：它不靠惊艳的第一眼，而是靠一层一层的历史堆出来——三国文化、春节文化、丝绸文化、红色文化、嘉陵江文化，都在这片丘陵里。</p>
+          <p>我把重点放在 <strong>仪陇朱德故里</strong>、<strong>张思德故里</strong> 与 <strong>琳琅山</strong>，理由很实际：这里是全国伟人故里中保护最完整、最原生态的一处，5.6 平方公里的核心景区里还住着 5000 多位村民；而山形是天然的五角星，山南还有一座客家“川北第一庄”。红色、山水、客家、非遗，四个主题能在同一个地方讲完；再加上同在仪陇的“两德故里”——元帅朱德与士兵张思德，这条红色叙事就有了首尾。</p>
+          <p>再加上南充的“四朵金花”与保宁醋、阆中丝毯，这个站的骨架就立住了：<em>一条红色主线（朱德 · 张思德），三条文化支线（山水 · 客家 · 非遗）</em>。</p>
+          <div class="notice" style="margin-top:24px;">
+            <div><strong>设计取向</strong>：配色取宣纸米白、黛青与朱砂，字体用思源宋体做标题、黑体做正文；版式留白多、装饰少，避免把红色文化做成“大红底+金字”的刻板印象。</div>
+          </div>
+        </div>
+        <div class="pic reveal d1">
+          <div class="pic-frame">
+            <img class="lazy" src="images/mabian-town.jpg" alt="马鞍镇与景区公路" width="800" height="599">
+            <span class="cap">马鞍镇：景区与小镇共生</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技术要点 -->
+  <section class="section tint" id="tech">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-label">技术要点</p>
+        <h2 class="sec-title">这个站用到了什么</h2>
+        <p class="sec-desc">全部手写 HTML / CSS / JavaScript，未引入任何第三方前端框架或 UI 库。</p>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <caption>技术点对照（对应课程考核要求）</caption>
+          <thead>
+            <tr><th style="width:150px;">技术点</th><th>实现位置</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>CSS 定位</td><td>导航栏 <code>fixed</code> 吸顶；轮播图“父相子绝”叠放；箭头与圆点绝对定位居中；页内导航 <code>sticky</code> 粘性定位</td></tr>
+            <tr><td>盒子模型与背景</td><td>卡片内边距、描金边框错位、渐变遮罩托字、多重背景纹理（宣纸质感）</td></tr>
+            <tr><td>浮动布局</td><td>“故居”页的图文环绕：图片 <code>float:left</code>，文字自动绕排，结尾 <code>clear</code></td></tr>
+            <tr><td>弹性布局 Flex</td><td>导航栏、图文并排、表单行、页脚栏目</td></tr>
+            <tr><td>网格布局 Grid</td><td>四色导览、卡片组、数据条、图集（跨行跨列的瀑布式排列）</td></tr>
+            <tr><td>表格</td><td>景区信息表、四季看点、非遗名录、技术点对照</td></tr>
+            <tr><td>列表</td><td>无序列表（要点）、有序列表（研学步骤、游览顺序）、自定义编号列表</td></tr>
+            <tr><td>表单控件</td><td>文本框、邮箱、电话、日期、下拉选择、单选、复选、多行文本、提交按钮</td></tr>
+            <tr><td>音频 / 视频</td><td>页面内 <code>&lt;audio&gt;</code> 背景音乐与导航栏音乐开关；<code>&lt;video&gt;</code> 嵌入原创短片</td></tr>
+            <tr><td>动画与过渡</td><td>轮播淡入、图片缓慢推镜（Ken Burns）、滚动入场、悬停位移、数字增长、进度条</td></tr>
+            <tr><td>JavaScript 交互</td><td>轮播控制、移动端菜单、选项卡、手风琴、图集灯箱、表单校验、滚动高亮</td></tr>
+            <tr><td>响应式</td><td>三档断点（1080 / 900 / 520），窄屏下导航折叠、图文改单列</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-grid reveal" style="margin-top:44px;">
+        <article class="card">
+          <div class="thumb"><img class="lazy" src="images/linlang-gate.jpg" alt="景区牌坊"><span class="badge">结构</span></div>
+          <div class="body">
+            <h3>站点结构</h3>
+            <p>根目录含 <code>index.html</code> 与 5 个英文名子页，配 <code>css/ images/ audio/ video/ js/</code> 五个资源目录，另有 <code>ai.txt</code> 记录创作提示词。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img class="lazy" src="images/papercut-vase.jpg" alt="剪纸纹样"><span class="badge">视觉</span></div>
+          <div class="body">
+            <h3>视觉规范</h3>
+            <p>颜色、字体、间距全部收在 CSS 变量里，改一处即可换肤；标题用宋体、正文用黑体，符合中文阅读习惯。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img class="lazy" src="images/silk-fabric.jpg" alt="丝绸面料"><span class="badge">性能</span></div>
+          <div class="body">
+            <h3>加载优化</h3>
+            <p>图片统一压缩到 1600px 以内并转渐进式 JPEG，首屏只加载必要图，其余由 <code>loading</code> 与懒加载淡入处理。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作团队 -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-label">制作团队</p>
+        <h2 class="sec-title">制作团队</h2>
+      </div>
+
+      <div class="split" style="align-items:flex-start;">
+        <div class="txt reveal">
+          <div class="table-wrap">
+            <table>
+              <caption>成员与分工</caption>
+              <thead>
+                <tr><th>姓名</th><th>分工</th><th>联系方式</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>谭之秀</td><td>选题策划 · 文案撰写 · 页面设计与前端实现</td><td>tan.zhixiu@example.com</td></tr>
+                <tr><td>前端开发课程组</td><td>课程指导 · 页面评审</td><td>course@example.com</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="form-note" style="margin-top:14px;">说明：本站为个人课程作品，联系邮箱与电话为示例信息，请勿真实拨打。</p>
+        </div>
+
+        <div class="txt reveal d1">
+          <ul class="info-list">
+            <li>
+              <span class="ico" aria-hidden="true">✉</span>
+              <div><strong>电子邮箱</strong><span>tan.zhixiu@example.com（工作日 24 小时内回复）</span></div>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true">☎</span>
+              <div><strong>联系电话</strong><span>138-0000-8888（示例号码）</span></div>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true">⌘</span>
+              <div><strong>项目仓库</strong><span>GitHub：github.com/example/nanchong-culture</span></div>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true">◎</span>
+              <div><strong>所在城市</strong><span>四川 · 南充（资料整理于成都）</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 留言表单 -->
+  <section class="section tint" id="form">
+    <div class="container narrow">
+      <div class="sec-head center reveal">
+        <p class="sec-label">留言板</p>
+        <h2 class="sec-title">给我们留一句话</h2>
+        <p class="sec-desc">如果你去过朱德故里，或者对南充的非遗有补充，欢迎留言。提交后由 JavaScript 校验并给出提示（教学演示，不发送真实请求）。</p>
+      </div>
+
+      <form class="form-card reveal" id="msgForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">您的称呼<span class="req">*</span></label>
+            <input type="text" id="name" name="name" placeholder="例如：李同学" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">电子邮箱<span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="用于接收回复" autocomplete="email">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="tel">联系电话（选填）</label>
+            <input type="tel" id="tel" name="tel" placeholder="手机号或座机">
+          </div>
+          <div class="field">
+            <label for="date">计划到访日期</label>
+            <input type="date" id="date" name="date">
+          </div>
+          <div class="field">
+            <label for="people">同行人数</label>
+            <input type="number" id="people" name="people" min="1" max="50" value="2">
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="topic">您最关心的话题</label>
+          <select id="topic" name="topic">
+            <option value="zhude">朱德故里与红色研学</option>
+            <option value="linlang">琳琅山与客家文化</option>
+            <option value="feiyi">南充非遗与手作体验</option>
+            <option value="food">风物美食与住宿</option>
+            <option value="other">其他建议</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label>出行方式（可多选）</label>
+          <div class="chip-group">
+            <label class="chip"><input type="checkbox" name="way" value="self"> 自驾</label>
+            <label class="chip"><input type="checkbox" name="way" value="train"> 高铁 + 班车</label>
+            <label class="chip"><input type="checkbox" name="way" value="tour"> 跟团</label>
+            <label class="chip"><input type="checkbox" name="way" value="study"> 学校研学</label>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label>是否需要讲解服务</label>
+          <div class="chip-group">
+            <label class="chip"><input type="radio" name="guide" value="yes"> 需要，希望有讲解员</label>
+            <label class="chip"><input type="radio" name="guide" value="no" checked> 不需要，自行参观</label>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="content">留言内容<span class="req">*</span></label>
+          <textarea id="content" name="content" placeholder="至少 8 个字，例如：想在暑假带孩子走红色研学线，希望推荐一条两天一夜的行程。"></textarea>
+          <p class="form-note">提交即表示同意本站将留言用于作品展示，不会公开您的联系方式。</p>
+        </div>
+
+        <div class="field full" style="display:flex;align-items:center;gap:10px;">
+          <input type="checkbox" id="agree" name="agree" checked style="width:15px;height:15px;accent-color:var(--jade);">
+          <label for="agree" style="margin:0;font-size:13.5px;color:var(--ink-soft);">我已阅读并同意上述说明</label>
+        </div>
+
+        <div class="form-foot">
+          <button class="btn dark" type="submit">提交留言 <span class="arrow">→</span></button>
+          <button class="btn" type="reset" style="background:transparent;border-color:var(--line);color:var(--ink-soft);">重填</button>
+          <span class="form-msg" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 参考资料 -->
+  <section class="section" id="refs">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-label">参考资料</p>
+        <h2 class="sec-title">参考资料</h2>
+        <p class="sec-desc">站内数据与史实依据以下公开资料整理，图片用于学习交流。</p>
+      </div>
+
+      <div class="split" style="align-items:flex-start;">
+        <div class="txt reveal">
+          <ol class="num-list">
+            <li>朱德故居管理局、南充市人民政府门户网站关于朱德故里景区、川北灯戏、川北剪纸的介绍。</li>
+            <li>中国非物质文化遗产网·中国非物质文化遗产数字博物馆：酿醋技艺（保宁醋传统酿造工艺）、地毯织造技艺（阆中丝毯织造技艺）项目页。</li>
+            <li>《人民日报》2016 年 10 月 8 日《朱德故居纪念馆：红色经典德铭天下》。</li>
+            <li>央视网 2016 年 11 月 29 日《朱德故里晋升 5A 级旅游景区》。</li>
+            <li>四川广播电视台 2025 年 4 月《南充仪陇：景镇融合让“景观游”变“全域游”》。</li>
+            <li>四川省情网《为非遗插上创新的翅膀》（《巴蜀史志》2022 年非遗增刊）。</li>
+            <li>《中国艺术报》2024 年 8 月 5 日 邹安音《高铁驶过琳琅山》。</li>
+          </ol>
+        </div>
+        <div class="txt reveal d1">
+          <h3 class="mini-title" style="margin-top:0;">图片来源 <small>Credits</small></h3>
+          <p style="font-size:14px;color:var(--ink-soft);">页面照片搜集自上述官方与媒体公开报道，仅用于课程作业的非商业展示，版权归原摄影者与机构所有；短片由站内实景照片剪辑而成，配乐为站内原创的国风环境音乐。</p>
+          <div class="notice" style="margin-top:20px;">
+            <div><strong>版权声明</strong>：本站代码与文案为原创，允许在学习范围内参考；如需转载图文，请联系原版权方。</div>
+          </div>
+          <p style="margin-top:26px;">
+            <a class="btn dark" href="index.html">回到首页 <span class="arrow">→</span></a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="seal">德乡</span><span>仪陇红色文化</span></div>
+        <p>一个关于仪陇的红色文化网页作品：从仪陇马鞍镇的朱德故里出发，到思德镇韩家湾村的张思德故里，看琳琅山的五角星、丁氏庄园的客家天井，也听一段还没散场的川北灯戏。</p>
+      </div>
+      <div class="foot-col">
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="zhude.html">朱德故里</a></li>
+          <li><a href="zhangside.html">张思德故里</a></li>
+          <li><a href="linlang.html">琳琅山水</a></li>
+          <li><a href="feiyi.html">南充非遗</a></li>
+          <li><a href="about.html">关于本站</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>资料</h4>
+        <ul>
+          <li><a href="zhude.html#spots">十四处纪念地</a></li>
+          <li><a href="linlang.html#kejia">客家与水席</a></li>
+          <li><a href="feiyi.html#list">国家级非遗名录</a></li>
+          <li><a href="#form">留言与建议</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>制作与联系</h4>
+        <p>
+          制作人：谭之秀<br>
+          专业方向：计算机应用技术<br>
+          邮箱：tan.zhixiu@example.com<br>
+          电话：138-0000-8888<br>
+          指导老师：前端开发课程组
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 仪陇红色文化主题站｜本站为 Web 前端课程期末作品，图文资料仅用于学习交流，版权归原作者所有。</span>
+      <span>素材来源：朱德故居管理局、南充市人民政府、中国非物质文化遗产网、四川日报等公开资料</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<audio id="bgm" loop preload="none" src="audio/nanchong-bgm.mp3"></audio>
+<script src="js/main.js"></script>
+</body>
+</html>
